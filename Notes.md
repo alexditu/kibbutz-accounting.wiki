@@ -1,0 +1,4 @@
+- parametrizare (interval Server, interval Client etc.)  
+- de citit doar ultima val din coada (de transformat coada in LIFO / stiva), generat IOU pe baza inform de la serer  
+- de verificat ca _MEREU_ counter-ul server-ului sa fie mai mic sau egal cu cel al clientului    
+- amount = server_counter - last_server_counter
